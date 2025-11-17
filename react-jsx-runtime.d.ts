@@ -1,3 +1,7 @@
-declare module 'react/jsx-runtime' {
-  export * from 'react/jsx-runtime';
+/// <reference types="react" />
+
+declare namespace JSX {
+  interface IntrinsicElements {
+    [elemName: string]: any;
+  }
 }

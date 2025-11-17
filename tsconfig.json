@@ -33,8 +33,10 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts"
-, "components/footer.jsx", "app/layout.tsx"  ],
+    ".next/dev/types/**/*.ts",
+    "components/footer.jsx",
+    "app/layout.tsx"
+  ],
   "exclude": [
     "node_modules"
   ]
